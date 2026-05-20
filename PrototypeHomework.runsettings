@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RunSettings>
+  <RunConfiguration>
+    <TargetFrameworkVersion>net9.0</TargetFrameworkVersion>
+    <TargetPlatform>x64</TargetPlatform>
+    <DisableAppDomain>true</DisableAppDomain>
+    <DotNetHostPath>C:\Program Files\dotnet\dotnet.exe</DotNetHostPath>
+  </RunConfiguration>
+</RunSettings>

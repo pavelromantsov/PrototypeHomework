@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <RunSettingsFilePath>$(MSBuildThisFileDirectory)PrototypeHomework.runsettings</RunSettingsFilePath>
+  </PropertyGroup>
+</Project>
